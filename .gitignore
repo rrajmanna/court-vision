@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Trained weights (large, download separately -- see README)
+models/*.pt
+
+# Data & outputs (large, don't commit video/binary artifacts)
+videos/*
+!videos/.gitkeep
+output_videos/*
+!output_videos/.gitkeep
+stubs/*
+!stubs/.gitkeep
+datasets/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
