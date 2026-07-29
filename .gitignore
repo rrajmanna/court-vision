@@ -24,3 +24,5 @@ datasets/
 .DS_Store
 .vscode/
 .idea/
+models/*.pt
+videos/*.mp4

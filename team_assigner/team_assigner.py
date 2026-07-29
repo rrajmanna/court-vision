@@ -76,6 +76,7 @@ class TeamAssigner:
         if color is None:
             return 1
 
-        team_id = int(self.kmeans.predict(color.reshape(1, -1))[0]) + 1
+        color_input = color.reshape(1, -1).astype(self.kmeans.cluster_centers_.dtype)
+        team_id = int(self.kmeans.predict(color_input)[0]) + 1
         self.player_team_cache[track_id] = team_id
         return team_id
