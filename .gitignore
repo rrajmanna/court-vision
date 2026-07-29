@@ -1,11 +1,4 @@
-# Python
-__pycache__/
-*.pyc
-.venv/
-venv/
-*.egg-info/
-
-# Trained weights (large, download separately -- see README)
+# Model weights (large, download separately)
 models/*.pt
 
 # Data & outputs (large, don't commit video/binary artifacts)
@@ -24,5 +17,3 @@ datasets/
 .DS_Store
 .vscode/
 .idea/
-models/*.pt
-videos/*.mp4
